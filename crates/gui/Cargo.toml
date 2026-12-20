@@ -1,0 +1,20 @@
+[package]
+name = "deadlock-picker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Native desktop GUI for Deadlock Server Picker"
+
+[[bin]]
+name = "deadlock-picker"
+path = "src/main.rs"
+
+[dependencies]
+dsp-core.workspace = true
+eframe.workspace = true
+egui.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+chrono.workspace = true
